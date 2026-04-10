@@ -21,7 +21,12 @@ services:
         sync: false  # Set this in Render dashboard
       - key: TWILIO_PHONE_NUMBER
         sync: false  # Set this in Render dashboard
-  - type: pgsql
-    name: water-surveillance-db
-    version: "15"
+      - key: DATABASE_URL
+        fromDatabase:
+          name: water-surveillance-db
+          property: connectionString
+
+databases:
+  - name: water-surveillance-db
+    postgresMajorVersion: "15"
     plan: free
