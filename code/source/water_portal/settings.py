@@ -145,7 +145,5 @@ TWILIO_AUTH_TOKEN = os.environ.get('TWILIO_AUTH_TOKEN', 'YOUR_TWILIO_AUTH_TOKEN'
 TWILIO_PHONE_NUMBER = os.environ.get('TWILIO_PHONE_NUMBER', '+1234567890')
 LOGIN_URL = 'login'
 
-# Twilio Settings
-TWILIO_ACCOUNT_SID = 'AC_YOUR_TWILIO_SID'  # Replace with actual SID
-TWILIO_AUTH_TOKEN = 'YOUR_TWILIO_AUTH_TOKEN'  # Replace with actual Token
-TWILIO_PHONE_NUMBER = '+1234567890'  # Replace with actual Twilio number
+# Twilio Settings (Loaded from environment variables above)
+# These were redundant hardcoded defaults
